@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="Cost-Optimized Time-Constrained Route Planner Banner">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="55%" stop-color="#1e1b4b"/>
+      <stop offset="100%" stop-color="#312e81"/>
+    </linearGradient>
+    <linearGradient id="routeGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#818cf8"/>
+      <stop offset="100%" stop-color="#34d399"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#818cf8"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="300" rx="20" fill="url(#bgGrad)"/>
+  <rect x="1" y="1" width="1198" height="298" rx="19" fill="none" stroke="#6366f1" stroke-opacity="0.28" stroke-width="2"/>
+
+  <g stroke="#94a3b8" stroke-opacity="0.07" stroke-width="1">
+    <line x1="0" y1="75" x2="1200" y2="75"/>
+    <line x1="0" y1="150" x2="1200" y2="150"/>
+    <line x1="0" y1="225" x2="1200" y2="225"/>
+    <line x1="820" y1="0" x2="820" y2="300"/>
+    <line x1="940" y1="0" x2="940" y2="300"/>
+    <line x1="1060" y1="0" x2="1060" y2="300"/>
+  </g>
+
+  <g transform="translate(760, 42)">
+    <path d="M 30 180 L 115 70 L 235 160 L 345 45" fill="none" stroke="#64748b" stroke-width="2" stroke-dasharray="6 6" stroke-opacity="0.55"/>
+    <path d="M 30 180 L 155 195 L 285 110 L 345 45" fill="none" stroke="#64748b" stroke-width="2" stroke-opacity="0.4"/>
+    <line x1="115" y1="70" x2="155" y2="195" stroke="#64748b" stroke-width="1.5" stroke-opacity="0.35"/>
+    <line x1="235" y1="160" x2="285" y2="110" stroke="#64748b" stroke-width="1.5" stroke-opacity="0.35"/>
+
+    <path d="M 30 180 L 115 70 L 285 110 L 345 45" fill="none" stroke="url(#routeGrad)" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <circle cx="30" cy="180" r="10" fill="#0f172a" stroke="#38bdf8" stroke-width="3.5"/>
+    <circle cx="115" cy="70" r="9" fill="#0f172a" stroke="#818cf8" stroke-width="3.5"/>
+    <circle cx="285" cy="110" r="9" fill="#0f172a" stroke="#818cf8" stroke-width="3.5"/>
+    <circle cx="345" cy="45" r="10" fill="#0f172a" stroke="#34d399" stroke-width="3.5"/>
+
+    <circle cx="155" cy="195" r="6" fill="#1e293b" stroke="#64748b" stroke-width="2"/>
+    <circle cx="235" cy="160" r="6" fill="#1e293b" stroke="#64748b" stroke-width="2"/>
+  </g>
+
+  <rect x="64" y="54" width="228" height="28" rx="14" fill="#38bdf8" fill-opacity="0.12" stroke="#38bdf8" stroke-opacity="0.35" stroke-width="1"/>
+  <text x="178" y="72" text-anchor="middle" fill="#7dd3fc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="600" letter-spacing="0.8">GRAPH OPTIMIZATION ENGINE</text>
+
+  <text x="64" y="132" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="38" font-weight="700" letter-spacing="-0.5">Cost-Optimized Time-Constrained</text>
+  <text x="64" y="180" fill="url(#accentGrad)" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="38" font-weight="700" letter-spacing="-0.5">Route Planner</text>
+
+  <text x="64" y="226" fill="#cbd5e1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="17" font-weight="400">Dual-objective pathfinding balancing travel budget and schedule limits across India's highway network</text>
+</svg>
